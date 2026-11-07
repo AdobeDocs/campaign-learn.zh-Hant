@@ -46,4 +46,4 @@ ht-degree: 100%
 * 已命名的權限
 * 新增資料夾層級的權限
 
->[!VIDEO](https://video.tv.adobe.com/v/3438198/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3505219/?captions=chi_hant&learn=on)
