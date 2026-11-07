@@ -70,7 +70,7 @@ ht-degree: 13%
    * 建立運運算元群組並指派已命名的許可權
    * 將產品設定檔對應⇄運運算元群組
 
->[!VIDEO](https://video.tv.adobe.com/v/3438198/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3505219/?captions=chi_hant&learn=on)
 
 請參閱[產品檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}，以取得詳細的書面逐步指南。
 
