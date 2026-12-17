@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign v8 用戶端主控台教學課程
+title: Campaign v8教學課程
 description: Adobe Campaign 為跨頻道客戶體驗設計提供平台，並為視覺行銷活動的策劃、即時互動管理和跨頻道執行提供環境。 本使用手冊包含 Adobe Campaign V8 用戶端主控台許多功能的相關影片和教學課程。
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Adobe Campaign v8 用戶端主控台教學課程
 

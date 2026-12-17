@@ -1,5 +1,5 @@
 ---
-title: 探索 Adobe Campaign v8 用戶端主控台使用者介面
+title: 探索Adobe Campaign v8使用者介面
 description: 瞭解 Adobe Campaign V8 使用者介面，以及如何瀏覽主要功能。
 feature: Overview
 jira: KT-7828
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '48'
-ht-degree: 100%
+source-wordcount: '46'
+ht-degree: 84%
 ---
 # 探索 Adobe Campaign v8 用戶端主控台使用者介面
 

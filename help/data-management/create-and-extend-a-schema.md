@@ -1,5 +1,5 @@
 ---
-title: 建立和擴充結構描述
+title: 建立和擴充方案
 description: 瞭解如何建立結構描述以及如何擴充現有結構描述。
 feature: Data Management
 jira: KT-7975
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '36'
-ht-degree: 100%
+ht-degree: 86%
 ---
 # 建立和擴充結構描述
 

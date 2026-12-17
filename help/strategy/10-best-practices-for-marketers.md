@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign 成功行銷的十大最佳實務
+title: 行銷人員Adobe Campaign成功的十大最佳實務
 description: 了解十大最佳實務，協助 Adobe Campaign 從業人員充分發揮並加速消費者數位轉型，並向客戶提供更佳體驗。
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # [!DNL Adobe Campaign] 成功行銷的十大最佳實務
 

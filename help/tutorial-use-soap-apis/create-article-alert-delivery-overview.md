@@ -1,5 +1,5 @@
 ---
-title: 建立文章警報傳遞 — 概觀
+title: 建立文章警報傳送 — 概觀
 description: 了解如何建立工作流程，藉由傳送電子郵件，向收件者提示他們訂閱的任何新文章。
 feature: Workflows, Targeting Activity, Query Editor
 doc-type: feature video
@@ -29,10 +29,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '108'
-ht-degree: 71%
+ht-degree: 65%
 ---
 # 建立文章警報傳遞 — 概觀
 

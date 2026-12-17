@@ -1,5 +1,5 @@
 ---
-title: 電子郵件傳送活動與傳送活動
+title: 電子郵件傳遞活動與傳遞活動
 description: 本影片說明如何設定和使用傳遞範本。
 feature: Delivery Templates
 jira: KT-3232
@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: fc09322a-8f3d-5905-be3d-96adfa806a40
     internal-label: Delivery Templates
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '59'
-ht-degree: 100%
+ht-degree: 89%
 ---
 
 # 電子郵件傳送活動與傳送活動

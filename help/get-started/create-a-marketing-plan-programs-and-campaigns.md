@@ -1,5 +1,5 @@
 ---
-title: 建立行銷計劃、方案和行銷活動
+title: 建立行銷計畫、方案和行銷活動
 description: 瞭解有助於有效規劃、執行和衡量跨頻道行銷活動的 Adobe Campaign 重要概念。
 feature: Campaigns
 jira: KT-7830
@@ -25,10 +25,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '70'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # 建立行銷計劃、方案和行銷活動
 

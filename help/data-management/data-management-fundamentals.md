@@ -1,5 +1,5 @@
 ---
-title: 使用 Adobe Campaign 工作流程進行資料管理的基礎知識
+title: 使用Adobe Campaign工作流程進行資料管理
 description: 瞭解以維度和工作表格為目標是什麼，以及 Adobe Campaign 如何跨不同資料來源管理資料。
 feature: Data Management
 jira: KT-9505
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '52'
-ht-degree: 100%
+source-wordcount: '50'
+ht-degree: 88%
 ---
 # 使用 Adobe Campaign 工作流程進行資料管理的基礎知識
 

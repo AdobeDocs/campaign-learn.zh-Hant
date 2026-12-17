@@ -1,5 +1,5 @@
 ---
-title: 帶 FFDA 的 API 準備機制
+title: 帶FFDA的API準備機制
 description: 瞭解 API 準備機制與完整 FDA 的工作原理。 瞭解使用準備的原因、Adobe 活動中準備的主要原則以及如何啟用自訂表格的準備機制。
 feature: Data Management
 jira: KT-7974
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # 帶 FFDA 的 API 準備機制
 

@@ -1,5 +1,5 @@
 ---
-title: 開始使用適用於管理員和開發人員的Adobe Campaign v8。
+title: 適用於管理員和開發人員的Adobe Campaign v8
 description: 本教學課程概述Campaign v8的主要管理和資料管理功能。 它針對從Campaign Standard移轉至Campaign v8的管理員和技術行銷人員。
 role: Admin, Developer
 level: Beginner, Experienced
@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '402'
-ht-degree: 13%
+source-wordcount: '399'
+ht-degree: 16%
 ---
 # 管理員與開發人員快速入門
 

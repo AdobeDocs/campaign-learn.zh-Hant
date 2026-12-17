@@ -1,5 +1,5 @@
 ---
-title: 建立和管理輪廓
+title: 建立和管理設定檔
 description: 了解如何存取輪廓資料、建立輪廓以及對建立的內容進行排序和篩選，以獲得更簡便的功能。 您還將了解如何符合一般資料保護規範 (GDPR) 和加州消費者隱私保護法 (CCPA)。
 feature: Profiles
 jira: KT-7843
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '87'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # 建立和管理輪廓
 

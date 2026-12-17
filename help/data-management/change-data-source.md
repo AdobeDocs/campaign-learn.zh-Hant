@@ -1,5 +1,5 @@
 ---
-title: 變更資料來源
+title: 變更資料Source
 description: 瞭解如何使用「變更資料來源活動」變更工作流程工作表格的資料來源，以靈活管理不同資料來源 (如 FDA、FFDA 和本機資料庫) 的資料。
 feature: Data Management
 jira: KT-8379
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '74'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # 變更資料來源
 
