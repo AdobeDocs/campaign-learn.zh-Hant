@@ -26,16 +26,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '43'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # 建立調查
 
 瞭解如何在 Adobe Campaign Classic 建立調查。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448084/?captions=chi_hant&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3415810/?learn=on){transcript=true}
 
 >[!NOTE]
 >本影片以 Campaign Classic V7 UI 錄製，但對 Campaign V8 同樣有效。

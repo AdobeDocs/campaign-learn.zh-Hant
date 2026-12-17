@@ -34,15 +34,15 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # 查詢文章和收件者訂閱值
 
 了解如何使用不同的定位和篩選維度來查詢資料，以及如何使用交集來聯結輸出，以利建立自動化內容摘要傳遞的使用案例。
 
->[!VIDEO](https://video.tv.adobe.com/v/3452901?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336537?quality=12&learn=on){transcript=true}
 
 下一步：[傳送傳遞給已訂閱的收件者](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)

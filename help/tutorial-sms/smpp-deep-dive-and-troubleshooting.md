@@ -1,5 +1,5 @@
 ---
-title: SMPP 協定深入剖析和疑難排解
+title: SMPP通訊協定深入剖析和疑難排解
 description: 瞭解如何建立 SMPP 連線以及 SMPP 如何通過 PDU 交換資料。 瞭解如何疑難排解連線問題。
 feature: SMS
 role: Admin, Developer
@@ -28,13 +28,13 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '52'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # SMPP 協定深入剖析和疑難排解
 
 瞭解如何建立 SMPP 連線以及 SMPP 如何通過 PDU 交換資料。 瞭解如何疑難排解連線問題。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453422?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/346489?quality=12&learn=on){transcript=true}

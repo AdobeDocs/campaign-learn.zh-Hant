@@ -37,13 +37,13 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '44'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # 建立及設計電子郵件傳遞
 
 瞭解建立電子郵件傳遞的流程，同時瞭解如何設計和個人化電子郵件內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444320?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333476?quality=12&learn=on){transcript=true}

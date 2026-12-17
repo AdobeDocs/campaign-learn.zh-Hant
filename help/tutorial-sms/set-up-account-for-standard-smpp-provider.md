@@ -1,5 +1,5 @@
 ---
-title: 為標準 SMPP 提供者設定簡訊帳戶
+title: 為標準SMPP提供者設定簡訊帳戶
 description: 了解如何使用 Adobe Campaign 建立 SMPP 帳戶、如何分析簡訊傳遞結果，以及依據您的 SMPP 提供者的規格自訂 SR 處理。 
 feature: SMS
 thumbnail: 343607.jpg
@@ -28,15 +28,15 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '121'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 為標準 SMPP 提供者設定簡訊帳戶
 
 了解如何使用 Adobe Campaign 建立 SMPP 帳戶、如何分析簡訊傳遞結果，以及依據您的 SMPP 提供者的規格自訂 SR 處理。
 
->[!VIDEO](https://video.tv.adobe.com/v/3454251?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/343607?quality=12&learn=on){transcript=true}
 
 請參閱[簡訊連接器協定和設定](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-protocol)以了解有關 SMPP 協定、外部帳戶設定，或針對常見問題進行疑難排解的詳細資訊。

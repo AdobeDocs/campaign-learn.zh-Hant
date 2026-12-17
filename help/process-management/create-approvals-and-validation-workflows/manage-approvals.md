@@ -32,10 +32,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '61'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 管理行銷活動中的核准
 
@@ -43,4 +43,4 @@ ht-degree: 100%
 
 瞭解如何設定核准和行銷活動，以及如何區分傳遞和工作流程核准。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426634?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334479?quality=12&learn=on){transcript=true}

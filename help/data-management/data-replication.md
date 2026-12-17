@@ -1,5 +1,5 @@
 ---
-title: 資料複製
+title: 資料復寫
 description: 瞭解 Adobe Campaign V8 使用哪些資料庫、複製資料的原因、正在複製哪些資料以及複製過程的工作方式。
 feature: Data Management
 jira: KT-7976
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '50'
-ht-degree: 100%
+ht-degree: 96%
 ---
 # 資料複製
 

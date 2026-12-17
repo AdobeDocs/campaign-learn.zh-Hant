@@ -1,5 +1,5 @@
 ---
-title: 存取內建報吿
+title: 存取內建報告
 description: 瞭解內建的報告和分析，以及如何產生傳遞報告。
 feature: Reporting
 jira: KT-7784
@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '39'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # 存取內建報吿
 
 瞭解 Adobe Campaign 中的內建報告和分析，以及瞭解如何產生傳遞報告。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448294?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334965?quality=12&learn=on){transcript=true}

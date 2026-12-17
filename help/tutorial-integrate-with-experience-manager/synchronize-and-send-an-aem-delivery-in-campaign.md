@@ -1,5 +1,5 @@
 ---
-title: 在 Campaign 同步並傳送 Experience Manager 電子郵件傳遞
+title: 同步和傳送Experience Manager傳遞
 description: 瞭解如何在 Campaign 測試並傳送 Experience Manager 建立的電子報。
 feature: Experience Manager Integration
 jira: KT-9606
@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '50'
-ht-degree: 100%
+source-wordcount: '48'
+ht-degree: 85%
 ---
 # 在 Campaign 同步並傳送 Experience Manager 電子郵件傳遞
 
 瞭解如何在 Campaign 測試並傳送 Experience Manager 建立的電子報。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444759?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340151?quality=12&learn=on){transcript=true}

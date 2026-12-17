@@ -26,16 +26,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '46'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 設計電子郵件以提供傳遞能力
 
 瞭解如何將傳遞能力的最佳實務運用在電子郵件傳遞上。
 
->[!VIDEO](https://video.tv.adobe.com/v/3452014?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333471?quality=12&learn=on){transcript=true}
 
 ## 額外資源
 

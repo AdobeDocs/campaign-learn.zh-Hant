@@ -1,5 +1,5 @@
 ---
-title: 使用 Experience Platform Mobile SDK 設定推送頻道
+title: 使用Experience Platform Mobile SDK設定推播
 description: 瞭解如何使用 Experience Cloud Mobile SDK 設定推送頻道。
 feature: Push
 jira: KT-7960
@@ -28,10 +28,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '47'
-ht-degree: 100%
+source-wordcount: '44'
+ht-degree: 84%
 ---
 # 使用 Experience Platform Mobile SDK 設定推送頻道
 

@@ -1,5 +1,5 @@
 ---
-title: 儘可能提高您的電子郵件ROI，瞭解讓訂閱者重新參與的最佳實務
+title: 最大限度地提高電子郵件ROI並改善訂閱者重新參與
 description: 瞭解如何最大化電子郵件ROI，並瞭解使訂閱者重新參與的最佳實務。 探索提高訂閱者參與度的策略，並瞭解電子郵件促銷活動的整體成功。
 solution: Campaign
 role: User
@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # 電子郵件ROI和讓訂閱者重新參與的最佳實務
@@ -164,4 +164,4 @@ ht-degree: 0%
 
 * **測試並學習** — 良好的測試計畫對於確保您的努力取得預期效果非常重要。 瞭解哪些有效哪些無效，並據此反複查詢。
 
-在[觀點](https://experienceleague.adobe.com/zh-hant/perspectives)中心瞭解更多策略和思想領導力。
+在[觀點](https://experienceleague.adobe.com/en/perspectives)中心瞭解更多策略和思想領導力。

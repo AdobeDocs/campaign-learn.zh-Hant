@@ -27,13 +27,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '34'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 執行行銷活動
 
 瞭解如何執行行銷活動、檢閱電子郵件傳遞和傳遞屬性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3452977?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334908?quality=12&learn=on){transcript=true}

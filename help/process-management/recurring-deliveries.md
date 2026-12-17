@@ -1,5 +1,5 @@
 ---
-title: 建立定期及持續的電子郵件傳遞
+title: 建立循環和持續的電子郵件傳遞
 description: 瞭解如何設定循環和持續傳遞，並瞭解兩種方法之間的差異。
 feature: Workflows
 jira: KT-7982
@@ -28,10 +28,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '233'
-ht-degree: 100%
+ht-degree: 97%
 ---
 # 建立定期及持續的電子郵件傳遞
 
@@ -55,10 +55,10 @@ ht-degree: 100%
 
 影片說明了如何設定循環傳送和排程器活動。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446885?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342638?quality=12&learn=on){transcript=true}
 
 ## 如何設定連續傳送 {#how-to-set-up-a-continuous-delivery}
 
 此影片說明如何使用增量查詢來設定持續傳送。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444578?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342637?quality=12&learn=on){transcript=true}

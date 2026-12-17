@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '33'
-ht-degree: 100%
+ht-degree: 84%
 ---
 # 產生描述性分析報告
 
 瞭解如何從工作流程產生[!UICONTROL descriptive analysis report]。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448840?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333994?quality=12&learn=on){transcript=true}

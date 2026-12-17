@@ -1,5 +1,5 @@
 ---
-title: 開始使用適用於管理員和開發人員的Adobe Campaign v8。
+title: 適用於管理員和開發人員的Adobe Campaign v8
 description: 本教學課程概述Campaign v8的主要管理和資料管理功能。 它針對從Campaign Standard移轉至Campaign v8的管理員和技術行銷人員。
 role: Admin, Developer
 level: Beginner, Experienced
@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '402'
-ht-degree: 13%
+source-wordcount: '399'
+ht-degree: 16%
 ---
 # 管理員與開發人員快速入門
 
@@ -47,7 +47,7 @@ ht-degree: 13%
 
 ## 瞭解Campaign v8架構
 
-請參閱[開始使用Campaign架構](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/architecture/general-architecture){target="_blank"}，先瞭解Campaign架構，再開始架構和組織您的執行個體。
+請參閱[開始使用Campaign架構](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/general-architecture){target="_blank"}，先瞭解Campaign架構，再開始架構和組織您的執行個體。
 
 
 ## 安裝用戶端控制台
@@ -56,7 +56,7 @@ ht-degree: 13%
 
 >[!VIDEO](https://video.tv.adobe.com/v/335375?quality=12&learn=on){transcript=true}
 
-如需詳細資訊，請參閱[使用使用者端主控台連線至Campaign](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/connect){target="_blank"}。
+如需詳細資訊，請參閱[使用使用者端主控台連線至Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/connect){target="_blank"}。
 
 ## 設定及管理存取權
 
@@ -70,19 +70,19 @@ ht-degree: 13%
    * 建立運運算元群組並指派已命名的許可權
    * 將產品設定檔對應⇄運運算元群組
 
->[!VIDEO](https://video.tv.adobe.com/v/3505219/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3438198/?learn=on)
 
-請參閱[產品檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}，以取得詳細的書面逐步指南。
+請參閱[產品檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/permissions/manage-permissions){target="_blank"}，以取得詳細的書面逐步指南。
 
 ## 設定您的執行個體
 
-* 請檢閱[Campaign實作准則](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/config/implement/implement){target="_blank"}，瞭解如何根據貴公司的需求調整Adobe Campaign以及組織實作。
-* [在此設定頻道](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/push/push-data-collection){target="_blank"}
-* [Experience Cloud觸發器設定](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers){target="_blank"}
+* 請檢閱[Campaign實作准則](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/implement/implement){target="_blank"}，瞭解如何根據貴公司的需求調整Adobe Campaign以及組織實作。
+* [在此設定頻道](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/push/push-data-collection){target="_blank"}
+* [Experience Cloud觸發器設定](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers){target="_blank"}
 
 ## 部署
 
-* [套件匯入/匯出](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages){target="_blank"}
+* [套件匯入/匯出](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
 ## 資料管理
 

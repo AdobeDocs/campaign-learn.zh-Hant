@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '89'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # 建立跨頻道行銷活動
 
@@ -41,4 +41,4 @@ ht-degree: 100%
 
 瞭解如何根據客戶與第一次傳送的互動，使用電子郵件和直接郵件傳送，建立跨頻道行銷活動。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426519?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335607?quality=12&learn=on){transcript=true}

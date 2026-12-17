@@ -34,13 +34,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '76'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # 傳送傳遞給已訂閱的收件者
 
 了解如何連結資料的兩個區段、建立文章警報電子郵件，以及根據從外部 API 收到的資料進行個人化。 我們將繼續建置在先前步驟中建立的工作流程：[查詢文章和收件者訂閱值](/help/tutorial-use-soap-apis/query-articles-and-recipient-subscription-values.md)影片。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449575?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336904?quality=12&learn=on){transcript=true}

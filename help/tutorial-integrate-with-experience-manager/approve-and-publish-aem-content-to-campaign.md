@@ -1,5 +1,5 @@
 ---
-title: 核准 Experience Manager 內容並發佈到 Campaign
+title: 在Campaign中核准並發佈Experience Manager內容
 description: 瞭解如何建立 Experience Manager 電子報，以及如何核准並發佈到 Campaign。
 feature: Experience Manager Integration
 jira: KT-9597
@@ -35,14 +35,14 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '54'
-ht-degree: 100%
+source-wordcount: '53'
+ht-degree: 84%
 ---
 # 核准 Experience Manager 頁面並發佈到 Campaign
 
 瞭解如何建立 Experience Manager 電子報，以及如何核准並發佈到 Campaign。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447582?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340678?quality=12&learn=on){transcript=true}
 

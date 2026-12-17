@@ -1,5 +1,5 @@
 ---
-title: 在工作流程中使用 SOAP API — 簡介
+title: 在工作流程中使用SOAP API — 簡介
 description: 了解如何使用 Adobe Campaign Soap API，並根據透過 API 收到的資料，建立進階的傳遞工作流程。
 feature: API
 jira: KT-7772
@@ -25,15 +25,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '67'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 在工作流程中使用 SOAP API — 簡介
 
 了解如何使用 Adobe Campaign Soap API，並根據透過 API 收到的資料，建立進階的傳遞工作流程。
 
->[!VIDEO](https://video.tv.adobe.com/v/3438347?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336639?quality=12&learn=on){transcript=true}
 
 下一部要觀看的影片：[步驟一：開始使用 SOAP API](/help/tutorial-use-soap-apis/get-started-with-soap-apis.md)

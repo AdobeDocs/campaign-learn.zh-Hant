@@ -1,5 +1,5 @@
 ---
-title: 建立匯出工作流程 (第二部分)— 擷取、格式化資料並儲存至外部帳戶
+title: 建立匯出工作流程 — 擷取並儲存資料
 description: 在建立匯出工作流程的教學課程第二部分，您將了解如何設定匯出資料的格式，以及如何將資料儲存至外部帳戶。
 feature: Data Management, Workflows
 jira: KT-8160
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 100%
+source-wordcount: '87'
+ht-degree: 90%
 ---
 # 建立匯出工作流程 (第二部分)：擷取、格式化資料並儲存至外部帳戶
 

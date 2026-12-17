@@ -1,5 +1,5 @@
 ---
-title: 建立匯出工作流程 (第一部分)— 尋找收件人清單的最後修改日期
+title: 建立匯出工作流程 — 尋找上次修改日期
 description: 在建立匯出工作流程的教學課程第一部分，了解如何建立工作流程，尋找從 Experience Platform 區段建立的收件者清單的最後修改日期。
 feature: Data Management, Workflows
 jira: KT-8162
@@ -33,16 +33,16 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '123'
-ht-degree: 100%
+source-wordcount: '116'
+ht-degree: 92%
 ---
 # 建立匯出工作流程 (第一部分)— 尋找收件人清單的最後修改日期
 
 在建立匯出工作流程的教學課程第一部分，了解如何建立工作流程，尋找從 Experience Platform 區段建立的收件者清單的最後修改日期。
 
->[!VIDEO](https://video.tv.adobe.com/v/3450058?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336387?quality=12&learn=on){transcript=true}
 
 ## 資產
 
